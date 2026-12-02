@@ -58,7 +58,8 @@ jobs:
           format: 'HTML'
           out: 'reports'
           args: >
-            --enableRetired
+             --enableRetired
+             --enableExperimental
 
       - name: Guardar informe SCA
         if: always()
